@@ -95,6 +95,32 @@ html {font-size:13px !important;}
 .paper-sheet .plan-card {break-inside:avoid;}
 .paper-sheet .opacity-60, .paper-sheet .opacity-85 {opacity:1 !important;}
 }
+</style><style>
+@media print {
+ @page { size: A4 portrait; margin: 12mm; }
+ html { font-size: 13px !important; -webkit-text-size-adjust:100%; }
+ html, body { width:auto !important; height:auto !important; min-height:0 !important; margin:0 !important; padding:0 !important; background:white !important; }
+ .paper-sheet { display:block !important; width:100% !important; max-width:none !important; overflow:visible !important; border:0 !important; box-shadow:none !important; }
+ .paper-sheet > header { padding:18px 22px !important; }
+ .paper-sheet > div { padding:18px 22px !important; display:block !important; }
+ .paper-sheet section { display:block !important; break-inside:avoid !important; page-break-inside:avoid !important; }
+ .paper-sheet > div > section:nth-of-type(3) { break-before:page !important; page-break-before:always !important; }
+ .paper-sheet header > div { flex-direction:row !important; align-items:flex-end !important; }
+ .paper-sheet header .sm\:block { display:block !important; }
+ .paper-sheet .sm\:grid-cols-12 { grid-template-columns:repeat(12,minmax(0,1fr)) !important; }
+ .paper-sheet .sm\:col-span-8 { grid-column:span 8 !important; }
+ .paper-sheet .sm\:col-span-4 { grid-column:span 4 !important; }
+ .paper-sheet .sm\:col-span-6 { grid-column:span 6 !important; }
+ .paper-sheet .sm\:col-span-12 { grid-column:span 12 !important; }
+ .paper-sheet .sm\:grid-cols-2, .paper-sheet .md\:grid-cols-2 { grid-template-columns:repeat(2,minmax(0,1fr)) !important; }
+ .paper-sheet .sm\:grid-cols-3 { grid-template-columns:repeat(3,minmax(0,1fr)) !important; }
+ .paper-sheet .lg\:grid-cols-4 { grid-template-columns:repeat(2,minmax(0,1fr)) !important; }
+ .paper-sheet .sm\:col-span-2, .paper-sheet .lg\:col-span-4 { grid-column:span 2 !important; }
+ .paper-sheet .plan-card { padding:14px !important; break-inside:avoid !important; }
+ .paper-sheet input { min-width:0; max-width:100%; color:#2c302e; }
+ .paper-sheet .leading-relaxed { line-height:1.45 !important; }
+ .no-print { display:none !important; }
+}
 </style></head>
 <body class="min-h-screen py-6 px-3 sm:px-6 lg:px-8">
 <!-- Barra de ações superior (oculta na impressão/PDF) -->
@@ -314,11 +340,11 @@ html {font-size:13px !important;}
 </div>
 <div>
 <p class="text-[11px] font-semibold uppercase tracking-wider text-sage-700">RG</p>
-<p class="text-sm font-medium text-ink mt-0.5">9.978.440-7</p>
+<input class="field-input w-full rounded-lg px-3 py-1.5 text-sm" type="text" value="" placeholder="Preencher" aria-label="Documento da profissional"/>
 </div>
 <div>
 <p class="text-[11px] font-semibold uppercase tracking-wider text-sage-700">CPF</p>
-<p class="text-sm font-medium text-ink mt-0.5">081.743.689-81</p>
+<input class="field-input w-full rounded-lg px-3 py-1.5 text-sm" type="text" value="" placeholder="Preencher" aria-label="Documento da profissional"/>
 </div>
 <div class="sm:col-span-2 lg:col-span-4 pt-2 border-t border-sage-200/60 flex items-center gap-2">
 <span class="text-[11px] font-semibold uppercase tracking-wider text-sage-700">Registro Profissional:</span>
